@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>كريم عباس | مطور برمجيات</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <!-- ربط ملف التنسيقات -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <!-- شريط التنقل -->
+    <nav class="main-nav">
+        <div class="container">
+            <a href="#" class="logo">كريم عباس</a>
+            <ul>
+                <li><a href="#" class="active">الرئيسية</a></li>
+                <li><a href="#about">عني</a></li>
+                <li><a href="#skills">مهاراتي</a></li>
+                <li><a href="contact.html">تواصل</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- رأس الصفحة -->
+    <header class="main-header">
+        <div class="container">
+            <h1>كريم عباس</h1>
+            <p class="subtitle">مطور واجهات أمامية وشغوف بتعلم التقنيات الجديدة</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- قسم "عني" -->
+        <section id="about">
+            <h2>عني</h2>
+            <p>
+                مرحباً! أنا كريم، مطور برمجيات أستمتع ببناء وتصميم تجارب مستخدم تفاعلية وجذابة. لدي خبرة في تقنيات الويب الحديثة وأسعى دائماً لتطوير مهاراتي وحل المشكلات بطرق إبداعية.
+            </p>
+        </section>
+
+        <!-- قسم المهارات -->
+        <section id="skills">
+            <h2>مهاراتي</h2>
+            <!-- أزرار فلترة المهارات -->
+            <div class="skill-filters">
+                <button class="filter-btn active" data-category="frontend">واجهات أمامية</button>
+                <button class="filter-btn" data-category="languages">لغات البرمجة</button>
+                <button class="filter-btn" data-category="tools">أدوات</button>
+            </div>
+            <ul id="skills-list-container" class="skills-list">
+                <!-- سيتم ملء المهارات هنا بواسطة JavaScript -->
+            </ul>
+        </section>
+
+        <!-- قسم التواصل -->
+        <section id="contact">
+            <h2>تواصل معي</h2>
+            <div class="contact-info">
+                <p>هل لديك فكرة مشروع أو ترغب في العمل معاً؟ أنا متاح دائماً لمناقشة الفرص الجديدة.</p>
+                <a href="contact.html" class="btn-contact">اذهب لصفحة التواصل</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ذيل الصفحة -->
+    <footer class="main-footer">
+        <p>&copy; 2024 كريم عباس. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <!-- ربط ملف الجافا سكريبت لتفعيل الميزات التفاعلية -->
+    <script src="karim.js"></script>
+  </body>
+</html>
